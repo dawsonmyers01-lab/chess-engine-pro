@@ -1,0 +1,24 @@
+{
+  "name": "chess-engine-pro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/uci.test.mjs tests/engine.test.mjs tests/rules.test.mjs",
+    "test:core": "node --test tests/uci.test.mjs tests/engine.test.mjs",
+    "test:stockfish": "node --test tests/stockfish.test.mjs",
+    "test:browser": "node --test tests/browser.test.mjs"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0"
+  },
+  "devDependencies": {
+    "playwright": "1.55.0"
+  }
+}

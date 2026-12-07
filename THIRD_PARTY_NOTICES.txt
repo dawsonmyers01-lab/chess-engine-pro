@@ -1,0 +1,14 @@
+Chess Engine Pro is provided under GPL-3.0-only. See LICENSE.txt.
+
+Stockfish.js 19.0.1 (Stockfish 19, WebAssembly port)
+License: GPL-3.0
+Engine authors and contributors: the Stockfish team, Nathan Rugg, and contributors listed by upstream.
+Exact release: https://github.com/nmrugg/stockfish.js/releases/tag/v19.0.1
+Corresponding source and build scripts: https://github.com/nmrugg/stockfish.js/tree/v19.0.1
+Source archive: https://github.com/nmrugg/stockfish.js/archive/refs/tags/v19.0.1.tar.gz
+Original project: https://github.com/official-stockfish/Stockfish
+Engine files are copied unmodified from the upstream release by scripts/build.mjs. The GPL text is in LICENSE.txt.
+
+chess.js 1.4.0, Jeff Hlywa and contributors
+License: BSD-2-Clause. Full notice is copied to vendor/CHESS-JS-LICENSE.txt during the build.
+Source: https://github.com/jhlywa/chess.js
